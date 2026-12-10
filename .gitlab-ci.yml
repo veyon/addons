@@ -25,12 +25,12 @@ build-linux:
   parallel:
     matrix:
       - DISTRO:
-        - debian.11
         - debian.12
         - debian.13
-        - fedora.43
         - fedora.44
+        - fedora.45
         - opensuse.leap.16.0
+        - opensuse.leap.16.1
         - opensuse.tumbleweed
         - rhel.8
         - rhel.9

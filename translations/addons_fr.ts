@@ -164,14 +164,6 @@
         <translation>Tchat</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Paramètres généraux</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Autoriser uniquement les messages en texte brut</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Pseudos</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Vous pouvez, si vous le souhaitez, saisir une expression régulière avec une capture afin d&apos;extraire une partie du nom de l&apos;ordinateur et de l&apos;utiliser comme nom d&apos;affichage pour celui-ci.
 
 Exemple : [^-]*-(ORD[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation>Utile dans des environnements mixtes, par exemple lorsque l&apos;on utilise le nom du client de session pour les sessions de serveur de terminaux alors que les ordinateurs physiques ne disposent pas de nom de client de session.</translation>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation>Utiliser le nom DNS si le nom de l&apos;ordinateur ne peut pas être déterminé</translation>
     </message>
     <message>
         <source>Locations</source>

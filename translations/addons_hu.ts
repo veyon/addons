@@ -164,14 +164,6 @@
         <translation>Üzenetek</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Általános beállítások</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Csak sima szöveges üzenetek engedélyezése</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Becenevek</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Opcionálisan írj egy reguláris kifejezést a számítógépnév egy részének kinyeréséhez, és használd ezt a számítógép megjelenített neveként.
 
 Példa: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

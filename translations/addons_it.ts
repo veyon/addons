@@ -27,11 +27,11 @@
     </message>
     <message>
         <source>Mute</source>
-        <translation>Muto</translation>
+        <translation>Disattiva audio</translation>
     </message>
     <message>
         <source>Unmute</source>
-        <translation>Non muto</translation>
+        <translation>Riattiva audio</translation>
     </message>
     <message>
         <source>Audio outputs</source>
@@ -70,7 +70,7 @@
     </message>
     <message>
         <source>Unmute audio outputs</source>
-        <translation>Disattiva uscite audio</translation>
+        <translation>Riattiva le uscite audio</translation>
     </message>
     <message>
         <source>Mute microphones</source>
@@ -82,7 +82,7 @@
     </message>
     <message>
         <source>Unmute microphones</source>
-        <translation>Disattivare i microfoni</translation>
+        <translation>Riattiva i microfoni</translation>
     </message>
     <message>
         <source>Device control</source>
@@ -162,14 +162,6 @@
     <message>
         <source>Chat</source>
         <translation>Chat</translation>
-    </message>
-    <message>
-        <source>General settings</source>
-        <translation>Impostazioni generali</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Consenti solo messaggi di testo normale</translation>
     </message>
     <message>
         <source>Nicknames</source>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Facoltativamente, inserisci un&apos;espressione regolare con un&apos;acquisizione per estrarre una parte del nome del computer e utilizzarla come nome visualizzato per il computer.
 
 Esempio: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation>Utile in ambienti misti, ad esempio quando si utilizza il nome del client di sessione per le sessioni del server terminale, mentre i computer fisici non dispongono di un nome del client di sessione.</translation>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation>Utilizzare il nome DNS se non è possibile determinare il nome del computer</translation>
     </message>
     <message>
         <source>Locations</source>

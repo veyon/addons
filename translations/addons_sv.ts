@@ -27,11 +27,11 @@
     </message>
     <message>
         <source>Mute</source>
-        <translation>Tyst</translation>
+        <translation>Stäng av ljudet</translation>
     </message>
     <message>
         <source>Unmute</source>
-        <translation>Aktivera ljud</translation>
+        <translation>Slå på ljudet</translation>
     </message>
     <message>
         <source>Audio outputs</source>
@@ -70,7 +70,7 @@
     </message>
     <message>
         <source>Unmute audio outputs</source>
-        <translation>Avaktivera ljudutgångarna</translation>
+        <translation>Slå på ljudutgångarna</translation>
     </message>
     <message>
         <source>Mute microphones</source>
@@ -82,7 +82,7 @@
     </message>
     <message>
         <source>Unmute microphones</source>
-        <translation>Stäng av mikrofoner</translation>
+        <translation>Slå på mikrofonerna</translation>
     </message>
     <message>
         <source>Device control</source>
@@ -142,7 +142,7 @@
     </message>
     <message>
         <source>Click to unmute microphones again.</source>
-        <translation>Klicka för att stänga av mikrofonerna igen.</translation>
+        <translation>Klicka för att slå på mikrofonerna igen.</translation>
     </message>
     <message>
         <source>Click to disable USB storage devices.</source>
@@ -154,7 +154,7 @@
     </message>
     <message>
         <source>Click to unmute speakers, headsets etc. again.</source>
-        <translation>Klicka för att stänga av ljudet för högtalare, headset etc. igen.</translation>
+        <translation>Klicka för att slå på ljudet för högtalare, headset etc. igen.</translation>
     </message>
 </context>
 <context>
@@ -162,14 +162,6 @@
     <message>
         <source>Chat</source>
         <translation>Chatt</translation>
-    </message>
-    <message>
-        <source>General settings</source>
-        <translation>Allmänna inställningar</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Tillåt endast meddelanden i klartext</translation>
     </message>
     <message>
         <source>Nicknames</source>
@@ -1154,6 +1146,14 @@ Example: [^-]*-(PC[0-9]*)</source>
 Exempel: [^-]*-(PC[0-9]*)</translation>
     </message>
     <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
         <source>Locations</source>
         <translation>Platser</translation>
     </message>
@@ -1354,7 +1354,7 @@ details prints name, address, port and locations of all discovered computers.
     </message>
     <message>
         <source>Gateway</source>
-        <translation>Betalmodul</translation>
+        <translation>Gateway</translation>
     </message>
     <message>
         <source>Add new location</source>

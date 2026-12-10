@@ -164,14 +164,6 @@
         <translation>Vestlus</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Üldised seaded</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Luba ainult lihttekstsõnumid</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Hüüdnimed</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Soovi korral sisestage fikseeritud regulaaravaldis, et eraldada osa arvuti nimest ja kasutada seda arvuti kuvanimena.
 
 Näide: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

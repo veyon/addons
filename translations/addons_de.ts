@@ -164,14 +164,6 @@
         <translation>Chat</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Allgemeine Einstellungen</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Nur Plaintext-Nachrichten erlauben</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Nicknamen</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Geben Sie optional einen regulären Ausdruck mit einem Capture ein, um einen Teil des Computernamens zu extrahieren und ihn als Anzeigenamen für den Computer zu verwenden.
 
 Beispiel: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation>Nützlich für gemischte Umgebungen, z. B. wenn der Sitzungs-Client-Name für Terminalserver-Sitzungen verwendet wird, während physische Computer keinen Sitzungs-Client-Namen haben.</translation>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation>DNS-Namen verwenden, wenn der Computername nicht ermittelt werden kann</translation>
     </message>
     <message>
         <source>Locations</source>

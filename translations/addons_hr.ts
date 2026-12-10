@@ -164,14 +164,6 @@
         <translation>Brbljanje</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Općenite postavke</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation type="unfinished"/>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Nadimci</translation>
     </message>
@@ -1142,6 +1134,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Opcionalno unesite regularni izraz s hvatanjem kako biste izdvojili dio imena računala i koristili ga kao prikazni naziv za računalo.
 
 Primjer: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

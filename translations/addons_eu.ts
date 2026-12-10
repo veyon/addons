@@ -164,14 +164,6 @@
         <translation>Txat</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Ezarpen orokorrak</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Baimendu testu arrunteko mezuak soilik</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Ezizenak</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Aukeran, sartu adierazpen erregular bat ordenagailuaren izenaren zati batekin eta erabili ordenagailuaren bistaratzeko izen gisa.
 
 Adibidea: [^ -] * - (PC [0-9] *)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

@@ -70,7 +70,7 @@
     </message>
     <message>
         <source>Unmute audio outputs</source>
-        <translation>Ses çıkışlarını sessize al</translation>
+        <translation>Ses çıkışlarının sesini aç</translation>
     </message>
     <message>
         <source>Mute microphones</source>
@@ -162,14 +162,6 @@
     <message>
         <source>Chat</source>
         <translation>Sohbet</translation>
-    </message>
-    <message>
-        <source>General settings</source>
-        <translation>Genel Ayarlar</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Yalnızca düz metin mesajlarına izin ver</translation>
     </message>
     <message>
         <source>Nicknames</source>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>İsteğe bağlı olarak, bilgisayar adının bir kısmını çıkarmak ve bunu bilgisayar için görüntü adı olarak kullanmak üzere bir yakalama içeren düzenli bir ifade girin.
 
 Örnek: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

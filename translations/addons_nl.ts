@@ -164,14 +164,6 @@
         <translation>Chat</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Algemene instellingen</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Alleen platte tekstberichten toestaan</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Bijnamen</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Voer optioneel een reguliere expressie met een capture in om een deel van de computernaam te extraheren en te gebruiken als weergavenaam voor de computer.
 
 Voorbeeld: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

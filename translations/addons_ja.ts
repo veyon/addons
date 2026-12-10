@@ -164,14 +164,6 @@
         <translation>チャット</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>一般設定</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>プレーンテキストのメッセージのみを許可</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>ニックネーム</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>必要に応じて、キャプチャを含む正規表現を入力することで、コンピュータ名の一部を抽出し、それをそのコンピュータの表示名として使用できます。
 
 例: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

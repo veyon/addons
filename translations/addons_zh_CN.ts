@@ -164,14 +164,6 @@
         <translation>聊天</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>常规设置</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>仅允许纯文本消息</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>`</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>您可以选择输入一个包含捕获组的正则表达式，以提取计算机名称的一部分，并将其用作该计算机的显示名称。
 
 示例：[^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>

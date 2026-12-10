@@ -164,14 +164,6 @@
         <translation>Bate-papo</translation>
     </message>
     <message>
-        <source>General settings</source>
-        <translation>Configurações gerais</translation>
-    </message>
-    <message>
-        <source>Allow plain text messages only</source>
-        <translation>Permitir apenas mensagens de texto simples</translation>
-    </message>
-    <message>
         <source>Nicknames</source>
         <translation>Apelidos</translation>
     </message>
@@ -1152,6 +1144,14 @@ Example: [^-]*-(PC[0-9]*)</source>
         <translation>Opcionalmente, insira uma expressão regular com uma captura para extrair uma parte do nome do computador e usá-la como nome de exibição do computador.
 
 Exemplo: [^-]*-(PC[0-9]*)</translation>
+    </message>
+    <message>
+        <source>Useful for mixed environments, e.g. when using the session client name for terminal server sessions while physical computers have no session client name.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Use DNS name if the computer name could not be determined</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>Locations</source>
